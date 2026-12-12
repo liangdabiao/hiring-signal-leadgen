@@ -1,0 +1,17 @@
+# 密钥：真实 Key 绝不能进仓库
+config.json
+.env
+*.local.json
+
+# 抓取结果与客户名单（含第三方公司名与手机号，不得公开）
+raw/
+*.csv
+*.json
+!assets/config.example.json
+
+# 生成物
+dashboard*.html
+__pycache__/
+*.pyc
+*.zip
+.DS_Store

@@ -1,0 +1,7 @@
+# 统一换行为 LF：否则 Windows 提交的 .sh 在 Linux/macOS 上 clone 后报 bad interpreter
+* text=auto eol=lf
+
+*.sh text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
