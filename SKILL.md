@@ -1,6 +1,6 @@
 ---
 name: hiring-signal-leadgen
-description: 用招聘网站的岗位 JD 反推企业真实采购需求，产出可拨打的 B2B 客户 BD 清单与看板。当用户提出「按招聘信号找客户」「从招聘岗位反推需求」「自动获客」「生成 BD / 陌拜 / 电销名单」「谁在招人就说明谁要买」「leadgen from job postings」「招什么岗说明缺什么能力」等需求时使用。依赖 browser-skill（bsk CLI）采集 BOSS 直聘岗位与 JD 原文，本机未安装时先按 browserskill.weixin.qq.com 的安装文档部署。
+description: 做国内市场找客户/开发客户，产出可直接拨打的潜在客户名单（潜客名单）：说清卖什么、卖给谁、要几条、覆盖哪个城市即可。两条路径——入口 A 用招聘岗位 JD 反推企业采购需求（谁在招人就说明谁要买，捞出公司名+证据句）；入口 B 用腾讯/高德地图 POI 找线下经销商、门店、代理商、工程商（捞出公司名+电话+地址+渠道层级）。当用户提出「找客户」「开发客户」「潜客名单」「按招聘信号找客户」「从招聘岗位反推需求」「自动获客」「生成 BD/陌拜/电销名单」「谁在招人就说明谁要买」「招什么岗说明缺什么能力」「找经销商」「找代理商」「铺渠道」「地图上找门店」「区域代理名单」「门店名单」「leadgen / lead generation」「hiring signal」等需求时使用。依赖 browser-skill（bsk CLI）采集 BOSS 直聘岗位与高德地图，本机未安装时先按 browserskill.weixin.qq.com 的安装文档部署；地图线首选腾讯 WebService（需 TMAP_KEY，免费额度够用），高德作补充。
 agent_created: true
 ---
 
